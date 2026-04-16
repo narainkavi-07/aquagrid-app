@@ -1,0 +1,6 @@
+{
+  "name": "AquaGrid Analytics",
+  "description": "High-fidelity IoT dashboard for water management with live simulated data, health scoring, and phantom flow detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
